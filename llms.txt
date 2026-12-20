@@ -1,0 +1,87 @@
+# Amber Saint
+
+> Amber Saint (also known as amber_saint17) is a project manager, server administrator and Discord bot developer. For three years Amber has led staff teams, run marketing and growth and managed large communities across gaming, esports, Star Wars and tech, with 10M+ combined members.
+
+## Key facts
+- Name: Amber Saint (Discord username: amber_saint17)
+- Roles: Project Manager, Server Administrator, Discord Bot Developer
+- Experience: 3 years of concurrent community management and bot making
+- Reach: 10M+ combined members across the communities contributed to
+- Built: Tower, an open-source Discord bot (MIT license) with 30+ slash commands and 17 modules
+- Also built: 3D models of BB-8 and R2-D2
+- Availability: open for commissions and management roles
+- Time zone: GMT+5:30
+
+## Links
+- Website: https://ambersaint.vercel.app/
+- Tower source code (MIT): https://github.com/ambersaint17/-OPEN-Tower
+- Tower video: https://youtu.be/y-10hRfeIN4
+- GitHub profile: https://github.com/ambersaint17
+- Discord profile: https://discord.com/users/1542873663278293150
+- Discord server (Tower, live): https://discord.gg/KhCgDPAABg
+- Roblox profile: https://www.roblox.com/users/7982369047/profile
+
+- Sponsor: https://github.com/sponsors/ambersaint17
+- Ask an AI about Amber: https://claude.ai/new (paste the prompt from the site footer)
+
+## Selected work
+- Budget Growth: Head of Operations at the agency behind a portfolio of games with hundreds of millions of visits
+- Pixel Interactive: Lead Management; the studio lists 195M+ total visits across its games
+- Tower: open-source Discord bot, 17 modules, 30+ slash commands
+
+## Communities and roles
+- Ember: Producer
+- Overlooked HQ™: Community Manager
+- The Galactic Empire: Moderation Head
+- Aeronexus: CMO
+- Versify: Marketing Manager
+- Omnitech: Marketing Supervisor
+- Rowboat's Recruitment Center: Manager
+- Sharky's Imperial Military: CET Director · Community Engagement Team
+- Code 3 Response Supply: Moderation Director
+- Clover Systems: Director - Operations and LiveOps
+- Lead Your Team To Victory!: Project Manager
+- Nexus Development: Project Manager
+- Karma: Management Team
+- Bee Fruits: Community Manager
+- Pixel Interactive: Lead Management
+- Rushed: Co-Founder
+- SoulForge: Project Manager
+- BudgetGrowthMarketing: Head of Operations
+- Powered By Fire: Manager
+- Fortify: Administrator
+- Avenor™ Official: Co-Founder
+
+## Common questions
+### Who is Amber Saint?
+I'm Amber Saint (amber_saint17), a project manager, server administrator and Discord bot developer. For three years I've led staff teams, run marketing and growth and managed large communities, reaching 10M+ members across gaming, esports, Star Wars and tech servers. I also built Tower, an open-source Discord bot with 30+ slash commands, and I'm open for commissions and management roles.
+
+### What kind of work are you looking for?
+Management first: project manager, server administrator or head of staff roles on Discord communities. I also take bot commissions, because building the tools a server needs is what I enjoy most.
+
+### Why should I hire you?
+I care about the community more than the title. I want to protect a server and keep it alive, and three years of managing communities, reaching 10M+ members, backs that up. I'm on Discord around five hours a day, I learn the rules and the role properly before I start, and I stay calm when things get tough.
+
+### What can you bring to my team?
+Clear communication and follow-through. I write and explain things cleanly, think creatively when a situation doesn't fit the rulebook, and I don't leave problems sitting. With my moderation and management experience, I get up to speed quickly.
+
+### How do you keep members happy?
+By being fair, consistent and helpful. I treat everyone the same regardless of who is involved, help people who come with good intentions, and stay professional with trolls. I keep the rules firmly in mind and stick to them even when it's tense.
+
+### What can you manage?
+Staff teams, moderation, marketing, support and day-to-day operations for Discord communities, including large networks.
+
+### Can you build a custom bot?
+Yes. Tell me what your server needs and I'll scope it, build it and document it so your staff can run it.
+
+### Is Tower open source?
+Yes. Tower is released under the MIT license at github.com/ambersaint17/-OPEN-Tower. The setup tutorial takes about 20 minutes, it runs on Node.js 20+ with discord.js 14 and a free Supabase database, and your data stays in your own database. There's also a video about it on YouTube.
+
+### How can I try your bots?
+Join my Discord server and use Tower live. Verification, rules, daily questions and the rest are all running there.
+
+### How do commissions work?
+It depends on what you need. Message me on Discord or use the form below, tell me about the project, and I'll reply with next steps and a quote.
+
+### Which time zone are you in?
+GMT+5:30. I'm active on Discord and Roblox daily.
