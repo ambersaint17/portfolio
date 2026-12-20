@@ -1,6 +1,6 @@
 # Amber Saint · Portfolio v2
 
-Static site (no build step) + four small Vercel serverless functions. Light/dark themes, live GitHub graph, live Discord member counts, visitor counter, "Ask Claude" button, sponsor section and a dithered-globe footer.
+Static site (no build step) + four small Vercel serverless functions. Light/dark themes, live GitHub graph, live Discord member counts, visitor counter, "Ask Claude" button, sponsor section and a dithered-globe footer. 
 
 ## Deploy (5 minutes)
 1. Drag the contents of this folder into a new GitHub repo (or replace your current one) and commit.
